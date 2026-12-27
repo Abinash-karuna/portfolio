@@ -1,124 +1,316 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-   <link rel="stylesheet" href="./styles.css">
-</head>
-<body>
-    
-   <header>
-    <div class="navi">
-        <a href="./index.html">HOME</a>
-        <a href="./contact.html">CONTACT</a>
-        <a href="./project.html">PROJECT</a>
-    </div> 
-</header>
-<div class="gap">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a10">
+    <meta
+      name="description"
+      content="Abinash is a Junior Engineer at Ford focused on full-stack development, Java, Spring Boot, Angular, and Google Cloud."
+    >
+    <title>Abinash | Full-Stack Engineer</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navi" aria-label="Main navigation">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+        <a href="./resume.pdf" download>RESUME</a>
+      </nav>
+    </header>
 
-</div>
+    <main>
+      <section class="middle" id="home" aria-labelledby="hero-title">
+        <img
+          src="./photo/profile-pic (4).png"
+          alt="Portrait of Abinash"
+          width="600"
+          height="600"
+        >
+        <h1 id="hero-title">ABINASH</h1>
+        <a class="hero-button resume-download" href="./resume.pdf" download>
+          Download resume <span aria-hidden="true">↓</span>
+        </a>
+        <div class="hero-details">
+          <h2>Junior Engineer at Ford</h2>
+          <p>
+            Hi there, I'm Abinash — a Junior Engineer at Ford building full-stack
+            applications with Angular, Spring Boot, PostgreSQL, and Google Cloud.
+            I enjoy Java development, REST APIs, IoT, and computer vision.
+          </p>
+          <div class="hero-highlights" aria-label="Career highlights">
+            <article>
+              <strong>100+</strong>
+              <span>Quality issues resolved</span>
+            </article>
+            <article>
+              <strong>Full-stack</strong>
+              <span>Angular · Java · GCP</span>
+            </article>
+            <article>
+              <strong>Building</strong>
+              <span>Useful and reliable software</span>
+            </article>
+          </div>
+          <div class="hero-links">
+            <a class="hero-button" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
+            <a class="hero-text-link" href="mailto:abikaruna2020@gmail.com">Get in touch</a>
+          </div>
+        </div>
+      </section>
 
-    <div class="middle">
-        <img src="./photo/profile-pic (4).png" /> 
-        
-        <h2>Hi, I'm ABINASH</h2>
-        <h3>Emerging IoT Developer</h3>
-        <p>Final Year<br/> B.E Electronics and Communication Engineering |IOT| at <br/>
-            R.M.K Engineering College<br>Intersted in Open Cv and web Developnment</p>
-       
-    </div>
-    <!-- name bar -->
-    <div class="gap">
-        
-    </div>
-<div class="about">
-    
-    <h2>ABOUT ME</h2>
-    <div class="free">
-    <p>I am self-assured and driven individual insearch of an engaging role where  I can apply my skills and experience to enhance the organization's progress and success,while also advancing my professional developnment
-        I am a self-motivated learner with endless curiosity and a fervent passion for personal and professional development. As an analytical problem solver with a practical mindset, I thrive on challenges and am driven to find effective solutions. I am an intent learner, constantly seeking to expand my knowledge and skills. Additionally, I consider myself a creative thinker and a competitive programmer, always striving to innovate and excel in my field </p>
-     </div> 
-</div>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <p class="section-kicker">PROFILE</p>
+        <h2 id="about-title">Building thoughtfully, learning continuously.</h2>
+        <div class="free">
+          <p>
+            I am a Junior Engineer at Ford working across full-stack development,
+            application quality, API conformance, and software testing. My work
+            includes resolving issues found through SonarQube and API conformance
+            scans, writing backend and performance test cases, and validating
+            application behavior.
+          </p>
+          <p>
+            With an Electronics and Communication Engineering background, I enjoy
+            solving problems at the intersection of software and connected
+            technology. I am especially interested in Java development, REST APIs,
+            backend engineering, and scalable, maintainable applications.
+          </p>
+        </div>
+      </section>
 
-<div id="resume">
-    <a href="resume.pdf" download>Download Resume</a>
-</div>
-<div class="education">
-    <div class="box">
-        <h1>ACADEMIC EXPERIENCE
-        </h1>
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="section-kicker">CURRENT ROLE</p>
+          <h2 id="experience-title">Professional experience</h2>
+        </div>
+        <div class="journey-layout">
+          <div class="timeline" aria-label="Professional journey">
+            <article class="timeline-item">
+              <time>[Start Date] – Present</time>
+              <h3>Junior Engineer · Ford Motor Company</h3>
+              <p>
+                Full-stack development with Angular, Java, Spring Boot,
+                PostgreSQL, and Google Cloud Platform.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <time>[Dates]</time>
+              <h3>Internship · CodeSoft</h3>
+            </article>
+            <article class="timeline-item">
+              <time>[Dates]</time>
+              <h3>Internship · Zwilling Kitchen</h3>
+            </article>
+            <article class="timeline-item">
+              <time>2021–2025</time>
+              <h3>B.E. Electronics and Communication Engineering</h3>
+              <p>R.M.K. Engineering College · CGPA 8.42</p>
+            </article>
+          </div>
+          <article class="experience-card">
+            <div class="experience-heading">
+              <div>
+                <h3>Responsibilities &amp; impact</h3>
+                <p class="experience-company">Ford Motor Company · Full-Stack Development</p>
+              </div>
+              <p class="experience-meta">[Location]</p>
+            </div>
+            <ul>
+              <li>
+                Contribute to application development using Angular, TypeScript,
+                Java, Spring Boot, PostgreSQL, and Google Cloud Platform.
+              </li>
+              <li>
+                Resolve 100+ issues identified through SonarQube and API
+                conformance scans, supporting code quality and standards.
+              </li>
+              <li>
+                Write JUnit test cases for backend testing and JMeter test
+                cases for performance testing.
+              </li>
+              <li>
+                Validate REST API conformance, application functionality, and
+                reliability.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-    </div>
-    <div class="inside">
-        <p id="college">R.M.K ENGINEERING COLLEGE(2021-25)<br>
-           
-                B.E in Electronics and Communication Engineering(CGPA-8.42)
-           </p>
-        <p id="twelve">G.B.PUBLIC SCHOOL<br>
-        
-            HSC-84.0%(2021)
+      <section class="all" id="skills" aria-labelledby="skills-title">
+        <p class="section-kicker">TECHNOLOGY</p>
+        <h2 id="skills-title">Skills &amp; tools</h2>
+        <div class="combine">
+          <article class="skills">
+            <h3>Languages</h3>
+            <p>Java<br>Python<br>C<br>TypeScript<br>SQL</p>
+          </article>
+          <article class="tech">
+            <h3>Frontend</h3>
+            <p>Angular<br>HTML<br>CSS</p>
+          </article>
+          <article class="soft">
+            <h3>Backend &amp; data</h3>
+            <p>Spring Boot<br>REST APIs<br>PostgreSQL</p>
+          </article>
+          <article class="Area">
+            <h3>Cloud, testing &amp; tools</h3>
+            <p>GCP · Cloud Run<br>Cloud Build · Artifact Registry<br>JUnit · JMeter<br>SonarQube · Git · GitHub · VS Code · Postman</p>
+          </article>
+          <article class="skills">
+            <h3>Additional knowledge</h3>
+            <p>Data Structures &amp; Algorithms<br>IoT<br>Machine Learning<br>Computer Vision</p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="certifications"
+        id="certifications"
+        aria-labelledby="certifications-title"
+      >
+        <p class="section-kicker">CONTINUOUS LEARNING</p>
+        <h2 id="certifications-title">Licenses &amp; certifications</h2>
+        <div class="certification-list">
+          <article class="certification-card certification-featured">
+            <p class="certification-issuer">GOOGLE · CLOUD</p>
+            <h3>Associate Cloud Engineer Certification</h3>
+            <p>Issued September 2026 · Expires September 2029</p>
+          </article>
+          <article class="certification-card">
+            <p class="certification-issuer">BOARD INFINITY</p>
+            <h3>Fundamentals of Java Programming</h3>
+            <p>Issued July 2025</p>
+            <p class="credential-id">Credential ID: S8Y3EAI6CWEN</p>
+          </article>
+          <article class="certification-card">
+            <p class="certification-issuer">LEARNQUEST</p>
+            <h3>Spring MVC, Spring Boot and REST Controllers</h3>
+            <p>Issued September 2025</p>
+            <p class="credential-id">Credential ID: SE5GK34LIEV4</p>
+          </article>
+          <article class="certification-card">
+            <p class="certification-issuer">BOARD INFINITY</p>
+            <h3>Frontend for Java Full Stack Development</h3>
+            <p>Issued August 2025</p>
+            <p class="credential-id">Credential ID: T61978TVHU5I</p>
+            <p class="certification-skill">Skill: Cascading Style Sheets (CSS)</p>
+          </article>
+          <article class="certification-card">
+            <p class="certification-issuer">GOOGLE CLOUD</p>
+            <h3>Google Cloud Fundamentals: Core Infrastructure</h3>
+            <p>Issued November 2025</p>
+            <p class="credential-id">Credential ID: YJP81LLHK3IA</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="final" id="projects" aria-labelledby="projects-title">
+        <p class="section-kicker">SELECTED WORK</p>
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-list">
+          <article class="project-card">
+            <p class="project-index">01 / ASSISTIVE TECHNOLOGY</p>
+            <h3>AI Assistive System for Visually Impaired People</h3>
+            <p>
+              Developed an AI-based assistive system using ESP32-CAM, object detection,
+              OCR, and text-to-speech to make visual information accessible
+              through audio.
+            </p>
+            <div class="project-tags">ESP32-CAM · Object Detection · OCR · Text-to-Speech</div>
+          </article>
+          <article class="project-card">
+            <p class="project-index">02 / FULL-STACK DEVELOPMENT</p>
+            <h3>Wallet Application</h3>
+            <p>
+              Developed a full-stack wallet application with a Spring Boot
+              backend and PostgreSQL database.
+            </p>
+            <div class="project-tags">Spring Boot · PostgreSQL</div>
+          </article>
+          <article class="project-card">
+            <p class="project-index">03 / INTERNET OF THINGS</p>
+            <h3>Smart Light Control Using Hand Gestures</h3>
+            <p>
+              Built a hand-gesture-controlled lighting project combining gesture
+              input with smart light control.
+            </p>
+            <div class="project-tags">Gesture Recognition · IoT</div>
+          </article>
+          <article class="project-card">
+            <p class="project-index">04 / COMPUTER VISION</p>
+            <h3>Animal Detection Using Computer Vision and IoT</h3>
+            <p>
+              Created an animal-detection project bringing together computer
+              vision and IoT.
+            </p>
+            <div class="project-tags">Computer Vision · IoT</div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="publication"
+        id="publication"
+        aria-labelledby="publication-title"
+      >
+        <p class="section-kicker">RESEARCH</p>
+        <h2 id="publication-title">Publication</h2>
+        <article class="publication-card">
+          <p class="publication-venue">IEEE · November 12, 2023</p>
+          <h3>
+            A Contemporary Voice Assisted LIDAR Based Self Piloting Intelligent
+            Wheelchair for Both Elderly And Disabled
+          </h3>
+          <p>
+            Publication describing a self-piloting wheelchair concept for
+            physically challenged people.
+          </p>
+        </article>
+      </section>
+
+      <section class="education" aria-labelledby="education-title">
+        <div class="box">
+          <p class="section-kicker">EDUCATION</p>
+          <h2 id="education-title">Engineering foundation.</h2>
+        </div>
+        <div class="inside">
+          <p id="college">
+            R.M.K. Engineering College<br>
+            B.E. in Electronics and Communication Engineering<br>
+            2021–2025 · CGPA 8.42
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2 id="contact-title">Interested in building something useful?</h2>
+        <p>
+          I am always interested in learning, solving engineering problems, and
+          contributing to impactful software.
         </p>
-        <p id="ten">G.B.PUBLIC SCHOOL<br>
-            
-                SSlC-87.4%(2019)
-               
-            
-        </p>
-    </div>
-</div>
+        <a class="hero-button" href="mailto:abikaruna2020@gmail.com">
+          abikaruna2020@gmail.com <span aria-hidden="true">↗</span>
+        </a>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/abinash-k-618750227/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/Abinash-karuna" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
 
-<!--SKILLS -->
-<div class="all">
-<h2 id="hello">PROFICIENT IN</h2>
-<div class="combine">
-<div class="skills">
-   <h2>Development Tools</h2>
-   <p>Pycharm<br>
-    Arduino Uno<br>
-    Visual Studio<br>
-    Excel
-   </p>
-</div>
-
-<div class="tech">
-    <h2>Technical</h2>
-    <p>Python<br>
-    Open CV<br>
-    HTML,CSS<br>
-    C Programming
-</p>
-</div>
-<div class="soft">
-    <h2>Soft Skills</h2>
-    <p>flexibility<br>
-    Team work<br>
-Self motivated<br>
-Problem Solving</p>
-</div>
-<div class="Area">
-    <h2>AREA Of Interst</h2>
-    <p>Sensor And Actuator<br>
-    Internet Of Things</p>
-</div>
-</div>
-</div>
-<!--PROJECTS -->
-<div class="final">
-<h2>PROJECT</h2>
-<div class="project">
-    <a href="./project.html">click here</a>
-
-</div>
-</div>
-
-
-<footer>
-    <p>Copyrights © 2024 by Abinash</p>
-</footer>
-    
-    
-    
-
-</body>
+    <footer>
+      <p>© <span id="current-year">2026</span> Abinash. Built with curiosity.</p>
+    </footer>
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
 </html>
