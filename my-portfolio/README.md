@@ -36,6 +36,10 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## GitHub Pages deployment
+
+The workflow at `../.github/workflows/deploy-angular-pages.yml` builds this app and deploys `dist/my-portfolio/browser` whenever the `main` branch is updated. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions** to enable the workflow.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
